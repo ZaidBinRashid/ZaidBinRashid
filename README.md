@@ -1,4 +1,4 @@
-# Hi, I'm Zaid Rashid 👋
+# Hi, I'm Zaid Bin Rashid 👋
 
 **Aspiring cybersecurity professional | Networking enthusiast | Learning in public**
 
